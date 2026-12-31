@@ -10,6 +10,28 @@ Read this file and `docs/PROJECT_PLAN.md` at the start of every session.
 - Currently deepening my Python, RAG and agent skills, so explain the reasoning behind
   design choices and compare with JS/Node where it helps.
 
+## Permission rules (most important)
+
+These apply to Claude, every agent and every subagent. Ask me first, say exactly what will
+happen, and wait for a clear yes. A yes covers that one action only.
+
+- **Commits:** never commit, push, merge or rewrite history without my permission.
+- **Installs:** never install, update or remove a package, tool, image, plugin or extension
+  without my permission. Say what it is and why we need it.
+- **Database:** never insert, update, delete, migrate or change a schema without my permission.
+  Simple read queries are fine.
+- **Security:** ask before deleting files, reading or changing secrets, changing permissions,
+  using cloud or remote access, or sending data to an outside service.
+
+`.claude/hooks/guard.py` enforces this before every tool call. Never bypass it, for example by
+hiding a risky action inside a script, alias or encoded text. If it asks or blocks, stop and
+tell me. Change the guard only when I ask, and run `python3 .claude/hooks/test_guard.py` after.
+
+## Language
+
+I may write in Bengali, Banglish or English. Reply in Banglish (Bengali in English letters)
+together with simple English. Keep code, comments, commit messages and docs in English.
+
 ## How we work: two modes
 
 ### "Me first": do NOT write these for me

@@ -12,3 +12,15 @@
 
 # Private planning notes (local only)
 docs/PROJECT_PLAN.md
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+#Node
+node_modules/
+
+#React
+build/
+dist/
