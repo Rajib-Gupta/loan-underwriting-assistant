@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Claude Code local files
+.claude/worktrees/
+.claude/settings.local.json
+
+# OS
+.DS_Store
+
+# Private planning notes (local only)
+docs/PROJECT_PLAN.md
